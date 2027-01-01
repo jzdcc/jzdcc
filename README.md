@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm jzdcc
 
-<!--
-**jzdcc/jzdcc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CS Sophomore · Building & learning from scratch.
 
-Here are some ideas to get you started:
+### Focus
+- Exploring **AI / Engineering** fundamentals & building small, useful tools
+- Documenting daily study notes and hands-on experiments
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Selected
+- [`-daily-learning-notes`](https://github.com/jzdcc/-daily-learning-notes) — Daily notes & scripts from scratch (`Shell`)
+
+### Projects
+- _More coming soon..._
+
+### Stats
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=jzdcc&show_icons=false&hide_border=true&hide_title=true&bg_color=00000000&text_color=6e7781&icon_color=6e7781)
+
+---
+
+<sub>Open to learning, collaborating, and building things that matter.</sub>
